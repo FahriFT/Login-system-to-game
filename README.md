@@ -1,2 +1,12 @@
-# Login-system-to-game
-Using python programming language, basic logic login system and mini games.
+# Python Game Login System
+
+Features:
+- Register
+- Login
+- Super Admin
+- Role System
+- Battle System
+- EXP & Level
+- OTP Simulation
+
+Made with Python.
