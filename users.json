@@ -1,0 +1,29 @@
+{
+    "owner": {
+        "email": "owner@gmail.com",
+        "password": "owner",
+        "role": "super_admin",
+        "coin": 99999,
+        "level": 99,
+        "exp": 0,
+        "hp": 100
+    },
+    "admin": {
+        "email": "admin",
+        "password": "admin",
+        "role": "admin",
+        "coin": 1271,
+        "level": 7,
+        "exp": 27,
+        "hp": 100
+    },
+    "user": {
+        "email": "user",
+        "password": "user",
+        "role": "player",
+        "coin": 3700,
+        "level": 11,
+        "exp": 634,
+        "hp": 100
+    }
+}
